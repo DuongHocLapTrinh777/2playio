@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>2 Player IO-style Game</title>
+  <style>
+    body {
+      background: #202731;
+      color: #fafafa;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+    }
+    canvas {
+      background: #3B4252;
+      margin: 30px auto 10px auto;
+      display: block;
+      border: 5px solid #fff;
+      border-radius: 10px;
+    }
+    #scoreboard, #timer, #endgame {
+      font-size: 1.3em;
+      margin-top: 8px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    #endgame {
+      color: #FFD600;
+      font-size: 2em;
+      margin-top:16px;
+    }
+    #controls {
+      font-size: 1em;
+      margin-top: 18px;
+      color: #A3BE8C;
+    }
+  </style>
+</head>
+<body>
+  <h1>2 Player IO-Style Game</h1>
+  <canvas id="gameCanvas" width="800" height="600"></canvas>
+  <div id="scoreboard">
+    <span id="score1">Player 1: 0</span>
+    &nbsp;|&nbsp;
+    <span id="score2">Player 2: 0</span>
+  </div>
+  <div id="timer">Time left: 60s</div>
+  <div id="endgame"></div>
+  <div id="controls">
+    <span>Player 1: <b>WASD</b> (<span style="color:#00FFD2">Green</span>)</span> |
+    <span>Player 2: <b>Arrow keys</b> (<span style="color:#FF3366">Pink</span>)</span>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
